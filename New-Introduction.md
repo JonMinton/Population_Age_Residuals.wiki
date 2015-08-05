@@ -40,7 +40,9 @@ Finally, we conclude the paper in section eight, which summarizes the main findi
 
 ## 6.1 Europe Overall
 
-### 6.1.1. CMR
+### 6.1.1. CMR - longer term
+
+![CMR - longer term](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_long_overall_cmr.png)
 
 Figure X shows the SCP for Europe as a whole. produced by aggregating together sex,year and age specific population counts and death counts from each of the countries. The mortality rates are presented on the llog scale with base 10, so each labelled contour indicates the exponent alpha in 10^alpha which produces an the CMR on the identity scale. For example, -1 indicates a CMR of 10^-1 or 1-in-10, risk of dying i nthe next year, -2 indicates a 1-in-100 risk of dying in the next year, and so on.
 
@@ -56,7 +58,40 @@ The SCP in figure X comprises thousands of data points, and contains a number of
 
 A slightly more subtle feature in the SCPs are the sharply rising contours, labelled -3.0 and -3.2 for males and -3.6 for females, which cross vertically up the Lexis surface and over the region 18 <a < 35 and 2000 < t < 2010. These suggest that over the period, and possibly during the early 1990s for females as well, the age-specific mortality rates reduced in Europe at an unprecedented rate. Unlike the gently risking contour lines associated with older ages, which had been continuing to move upwards for decades, the gradient of these contour lines is so steep as to be almost vertical, a level of abruptness which may be suggestive of the kind of statistical artefact that initially concerned us. 
 
+### 6.1.2. CMR - age/year localised 
+
+![short cmr ](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_short_overall_cmr.png)
+
 To explore these sections of the Lexis surface more carefully we draw a new map, narrowed down on 1970 <t < 2010 and 20 < a < 50, and rescaling the contours presented and level shading to the smaller range of age-specific mortality rates within this region. Figure XXX presents this. The contracts between the long-term trends in the age-specific mortality rates at 35 < a < 50, and the abrupt decreases in age-specific mortality at 20 < a < 35 is clear. For example, compare the contour line labelled -3.0 with -3.5 and -3.6 for males, and the contour line labelled -2.7 with -3.0 for males. In both cases, though especially for females, the contour line that crosses the older age region has been continuing upwards to higher ages almost linearly, whereas the younger age contours appear much more abrupt and non-linear, risking vertically, before running parallel with higher adjacent contours.
 
+Another important pattern this 'zoomed in' SCP shows is in the differences between males and females in the early 1990s - for example, look at the contour line labelled -2.8 for males and contract it with the contour labelled -3.2 for females. The male contour line drops abruptly over the years 1987 to 1991, before plateauing for four years, then rising again. The equivalent female contour line perhaps no longer rises at the same rate over this period, but the dip - a moving forward of mortality risks to older ages - is not apparent. The extent to which this overall dip is due to trends in Eastern Europe will be explored later. 
 
-Another important pattern this 'zoomed in' SCP shows is in the differences between males and females in the early 19990s - for example, look at the contour line labelled -2.8 for males and contract it with the contour labelled -3.2 for females. The male contour line drops abruptly over the years 1987 to 1991, before plateauing for four years, then rising again. The equivalent female contour line perhaps no longer rises at the same rate over this period, but the dip - a moving forward of mortality risks to older ages - is not apparent. The extent to which this overall dip is due to trends in Eastern Europe will be explored later. 
+### 6.1.2. PPR long term
+
+
+![short ppr](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_short_overall_ppr.png)
+
+Figure xxx shows PPR, presented as value per 10000, for the whole of Europe for 1 <= a <= 90, and 1951 <= t<= 2001. The values over this Lexis surface are more discontinuous than for mortality rates and so a level plot rather than an SCP is used. The magnitude of the maximum value presented is 20, with magnitudes above this level truncated to these limits, so some of the values represented with the darkest shades of red or blue have magnitudes in excess of thse values.
+
+Some immediately identifiable patterns in the data include:
+
+1) period effects in years 1959 and 1956. These indicate strong discontinuities in the data from the preceding years, either due to the introduction of new countries to the data being aggregated, or to changes in the recorde keeping processes within one or more countries in these years. They could also indicate changes in how population and death counts are estimated and enumerated by the HMD. 
+
+**ACTION: Review methods guide and first year of countries in the dataset**
+
+
+2) An age effect discontinuity at age 80 years, which has become fainter over time. This is an artefact of a different method being used to estimate death counts and population counts from the ages of 80 years and above within the HMD, as historically many countries did not include sufficiently age disaggregated counts above this age. **details of HMD methods here** The reducing intensity of the shades at this age in recent years seems to suggest reduced model dependency for the more recent data, which ould be consistent with improved data quality for older persons over time. 
+
+3) Two apparent cohort effects, appearing as two alternatively colour diagonal streaks running through the top right quarters of the figures. The origin of the first of these cohorts seems to be the year 1981, and the second 1922 **confirm...**) The first indicates that at older ages population counts were consistently less numerous than expected; the second a consistent 'over-count'. **offer possible explanations**
+
+4) A generally 'streaky', vertical appearance to both maps, with vertical bands of reds and blues appearing every few years. These seem to reflect the use of censuses from individual countries to correct population counts. Two prominent streaks are 1963, which is redder than the previous years, and 1971, which is bluer. This suggests that in the first case population counts were adjusted upwards, and in the second case were adjusted downwards, as a result of census data. Another clue of the effect of census corrections is in the localized appearance of some diagonal bands between nearby periods marked by the vertical streaks. For example, between 1975 and 1980 diagonal lines are apparent in middle age. Similar bust stronger diagonal streaks are also apparent during the 1950s. Such diagonal inter period streaks appear to have become less common over time, reflecting both longer numbers of countries being aggregated meaning that the values from a single country are 'washed out' to an extent), and improved quality of record keeping. Within the regional version of the is lattice plot the importance of census corrections can be explored further by comparing the subplots for Northern Europe, which has very good record keeping processes, with Eastern Europe, whose estimates are likely to be more census dependent.
+
+
+The regions of the surface which are of most interest to us are 1987 <= t <= 2010, and approximately 1 <= a <= 40. The first pattern to notice here is a vertical streak in the year 1988, which for males is blue over 20 <= a <= 40, and red at older ages. After this year a number of other vertical streaks are apparent age years 1990, 1993, and then again in 2004. Unlike earlier vertical streaks which appear linked to population count corrections, these are more localised to particular age ranges, and less clearly localised to single years. The first of these two disruptions, of course, appears near the end and following the collapse of the USSR; and the second wave of disruption follows the eastwards expansion of the EU, granting freedom of labour mobility to an estimate XXX of people in Eastern Europe. For both males and females a horizontal streak is also apparent at age 20. These features make the pattern distinct from those described earlier, and so less likely to be artefacts of individual countries population count corrections. 
+We suggest instead they reflect genuinely greater mobility flow velocities within European countries within these years, and in particular among young adults. 
+
+
+### 6.1.3. PPR age-year localised
+
+
+Figure XXX 'zooms in' on the regions of the Lexis surface where these last few patterns are most apparent, 1970 <= t<= 2011, and 20 <= a <= 50. An SCP is used because overall the surface is less discontinuous than in fig XXX, so meaning that contours are present in this figure, and are labelled. 
