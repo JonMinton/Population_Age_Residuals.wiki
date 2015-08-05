@@ -68,8 +68,7 @@ Another important pattern this 'zoomed in' SCP shows is in the differences betwe
 
 ### 6.1.2. PPR long term
 
-
-![short ppr](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_short_overall_ppr.png)
+![long ppr](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_long_overall_ppr.png)
 
 Figure xxx shows PPR, presented as value per 10000, for the whole of Europe for 1 <= a <= 90, and 1951 <= t<= 2001. The values over this Lexis surface are more discontinuous than for mortality rates and so a level plot rather than an SCP is used. The magnitude of the maximum value presented is 20, with magnitudes above this level truncated to these limits, so some of the values represented with the darkest shades of red or blue have magnitudes in excess of thse values.
 
@@ -92,6 +91,9 @@ We suggest instead they reflect genuinely greater mobility flow velocities withi
 
 
 ### 6.1.3. PPR age-year localised
+
+
+![short ppr](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_short_overall_ppr.png)
 
 
 Figure XXX 'zooms in' on the regions of the Lexis surface where these last few patterns are most apparent, 1970 <= t<= 2011, and 20 <= a <= 50. An SCP is used because overall the surface is less discontinuous than in fig XXX, so meaning that contours are present in this figure, and are labelled. 
