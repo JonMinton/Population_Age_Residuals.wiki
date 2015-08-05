@@ -70,7 +70,7 @@ Another important pattern this 'zoomed in' SCP shows is in the differences betwe
 
 ![long ppr](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_long_overall_ppr.png)
 
-Figure xxx shows PPR, presented as value per 10000, for the whole of Europe for 1 <= a <= 90, and 1951 <= t<= 2001. The values over this Lexis surface are more discontinuous than for mortality rates and so a level plot rather than an SCP is used. The magnitude of the maximum value presented is 20, with magnitudes above this level truncated to these limits, so some of the values represented with the darkest shades of red or blue have magnitudes in excess of thse values.
+Figure xxx shows PPR, presented as value per 1000, for the whole of Europe for 1 <= a <= 90, and 1951 <= t<= 2001. The values over this Lexis surface are more discontinuous than for mortality rates and so a level plot rather than an SCP is used. The magnitude of the maximum value presented is 20, with magnitudes above this level truncated to these limits, so some of the values represented with the darkest shades of red or blue have magnitudes in excess of thse values.
 
 Some immediately identifiable patterns in the data include:
 
