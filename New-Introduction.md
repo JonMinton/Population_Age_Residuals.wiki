@@ -108,10 +108,26 @@ Before 1988, PPR values had tended to be around zero, except for the years 1972-
 In the next section we look to see if the two variables we have mapped so far, PPR and log 10 CMR, could be associated, and in particular if there is evidence that high PPR values are linked with reduced CMR values. 
 
 
-## 6.2. Associations explored using Composite Shaded Contour Maps
+## 6.2. Associations explored using Composite Shaded Contour Plots
 
 
 As mentioned in section XXX, SCPs involve visual redundancy in the information they present, with the same variable represented both using coloured cells (level plots) and labelled contour lines (contour plots). As the amount of data being conveyed visually is large this visual redundancy is generally useful, as it provides two complementary clues as to true values and patterns to the viewer. However it also means we can represent exactly twice as many points of data within the same image, by having one variable, in our case PPR, represented by colour/shade, and the other variable, in our case log CMR, represented by the contour lines. In this example PPR is better represented by the levelplots because both colour and shade represent something different, the shade indicating a magnitude of difference from zero, and the colour the direction of the difference from zero. However in many other examples the choice about which of two variables to represent using shade/colour, and which to represent using contour lines, may be arbitrary. 
 
 Of particular interest in the CSCPs presented below are general or localised examples of the contour lines appearing to be 'drawn towards' or 'repelled away' from high PPR values. In particular, our motivating concern, that reductions in age-specific mortality could in part be an aftefact of over-counting, which would lead to high positive PPR values, would therefore be signalled by contour lines which appear to be 'repelled by,, i.e. to bend sharply away from, red cells, with the degree of apparent 'repulsion' of the contour lines appearing to be positively related to the darkness of these cells. Conversely, this hypothesis would suggest that the contour lines would appear to be 'attracted to' blue cells. 
+
+### 6.2.1. Long-term CSCP
+
+![long term composite](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_long_overall_composite.png)
+
+Figure XXX shows the CSCP for all ages up to 90 years and for the years from 1950 to 2011. The contour lines, representing log mortality rates using a base 10 scale, have been placed quite sparsely apart, at intervals of 0.5, because the image is already quite complex, and the total range of age-specific log mortality rates is large given the wide range of ages. However, this resolution of contour lines is still enough to identify some important potential associations between the PPRs and CMRs. Two such associations, in particular, are very clear from this image, and present for both sexes. 
+
+The first of these two patterns is the apparent association between the two nearby PPR 'ridges', which appear as diagonal streaks running diagonally, up and right along the Lexis surface, and reaching, age age 90 years, the year 2006 for the negative PPR streak, and 2010 for the positive PPR streak. As mentioned previously, the blue streak indicates suggests a cohort effect with its origin in 1914, and the red streak a cohort effect with its origin in 1920. **Need to discuss this from a historical/methodological viewpoint** 
+
+Importantly from our perspective, the CMR contour lines appear to be 'disrupted' by the PPR ridges for both sexes, with the red PPR ridges being associated with the contour lines moving downwards, indicating slightly elevated CMRs than would otherwise be expected given broader trends in age-specific mortality; and more speculatively the blue ridge being associated with an opposite effect, a nudging upwards of the contour lines indicating a very slight possible 'positive cohort effect'. The negative cohort effect associated with being born in the wake of the first world war has been discussed at length elsewhere, but the association shown here with ridges in PPR values suggests that the some of this additional apparent excess mortality could be artefactual. 
+
+The second pattern we can clearly see in this image, which seems strong indication that our initial hypothesis was correct, is shown by the routes taken by the -3.5 contour line for females, and the -3.0 contour line (a 1/1000 risk of death in the next year) for males. We can see clearly that for both sexes these contour lines, after moving gradually up to older ages since the 1970s, then move up very abruptly upwards in the early 2000s. Importantly, for both sexes the contour lines appear as if they are 'repelled by' the prominent cluster of red PPR values, associated with younger adults from around 2004 onwards, for both sexes. The abruptness of the rise of this contour, if taken at face value, suggests an unprecedented decrease in the age-specific mortality risk of death for Europeans in the early to mid 2000s, unlike anything observed in at least fifty years previously. The co-occurrence of this apparent rapid drop in age-specific mortality with an unprecedentedly high cluster of PPR values instead provides a strong hint that an artefactual explanation is more plausible. 
+
+### 6.2.2. Localised CSCP
+
+[https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_short_overall_composite.png](short term Composite)
 
