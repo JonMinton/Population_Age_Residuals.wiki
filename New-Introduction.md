@@ -129,5 +129,5 @@ The second pattern we can clearly see in this image, which seems strong indicati
 
 ### 6.2.2. Localised CSCP
 
-![https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_short_overall_composite.png](short term Composite)
+![short term composite](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_short_overall_composite.png)
 
