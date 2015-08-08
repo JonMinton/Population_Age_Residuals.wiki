@@ -66,7 +66,7 @@ To explore these sections of the Lexis surface more carefully we draw a new map,
 
 Another important pattern this 'zoomed in' SCP shows is in the differences between males and females in the early 1990s - for example, look at the contour line labelled -2.8 for males and contract it with the contour labelled -3.2 for females. The male contour line drops abruptly over the years 1987 to 1991, before plateauing for four years, then rising again. The equivalent female contour line perhaps no longer rises at the same rate over this period, but the dip - a moving forward of mortality risks to older ages - is not apparent. The extent to which this overall dip is due to trends in Eastern Europe will be explored later. 
 
-### 6.1.2. PPR long term
+### 6.1.3. PPR long term
 
 ![long ppr](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_long_overall_ppr.png)
 
@@ -90,13 +90,14 @@ The regions of the surface which are of most interest to us are 1987 <= t <= 201
 We suggest instead they reflect genuinely greater mobility flow velocities within European countries within these years, and in particular among young adults. 
 
 
-### 6.1.3. PPR age-year localised
+### 6.1.4. PPR age-year localised
 
 
 ![short ppr](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_short_overall_ppr.png)
 
 
 Figure XXX 'zooms in' on the regions of the Lexis surface where these last few patterns are most apparent, 1970 <= t<= 2011, and 20 <= a <= 50. An SCP is used because overall the surface is less discontinuous than in fig XXX, meaning that the contours can be added and labelled without significantly obscuring the levels themselves. To avoid drawing too much attention to the concourses they have been drawn in with a light gray rather than stronger colour.
+
 
 The 'zoomed in' PPR figure shows the magnitude of the positive PPR in the 2000s to have been greater than in the 1990s, the 1980s, and most of the 1970s, and to be concentrated amongst young adults. The contour lines are drawn at PPR values two units apart within the range -20 to +20 (i.e. -20, -18, -16, and so on) and so the corresponding PPR values of particular cells can be identified fairly precisely. From the contours we know that the PPR values peaked at a range between +16 and +18 per 1000 for females, aged 22 years, and in 2006; and for males peaked at a value of around 14, in 24-26 year olds, and in 2003. High PPR values are present from around 2004 onwards, mainly until 2008. We can see that after 2008 values still remain at high levels. For example, for females within the age range 2- to 25 years PPR tended to be in the 10-12 range; and for males of the same age range PPR values have been around 2--25. For both sexes, PPR values decrease with age after the peak PPR ages described before. For example, for females in 2006 the rates are highest at slightly above 16 at age 23, then drop to 14 by age 24, to 12 by age 26, to 10 by age 29, 8 by age 32, and to 4 by age 37. For males in the same year PPR was 12 at age 26, 10 at age 30, 8 at age 31, and 4 at age 38. By around the age of 50 years PPR values have reduced close to zero for both sexes. 
 
@@ -105,3 +106,12 @@ A foreshadowing of the large PPR values which occurred from 2004 is seen to have
 Before 1988, PPR values had tended to be around zero, except for the years 1972-4, when they were elevated, peaking above 10 for 23 year old males. **See if another EU expansion **
 
 In the next section we look to see if the two variables we have mapped so far, PPR and log 10 CMR, could be associated, and in particular if there is evidence that high PPR values are linked with reduced CMR values. 
+
+
+## 6.2. Associations explored using Composite Shaded Contour Maps
+
+
+As mentioned in section XXX, SCPs involve visual redundancy in the information they present, with the same variable represented both using coloured cells (level plots) and labelled contour lines (contour plots). As the amount of data being conveyed visually is large this visual redundancy is generally useful, as it provides two complementary clues as to true values and patterns to the viewer. However it also means we can represent exactly twice as many points of data within the same image, by having one variable, in our case PPR, represented by colour/shade, and the other variable, in our case log CMR, represented by the contour lines. In this example PPR is better represented by the levelplots because both colour and shade represent something different, the shade indicating a magnitude of difference from zero, and the colour the direction of the difference from zero. However in many other examples the choice about which of two variables to represent using shade/colour, and which to represent using contour lines, may be arbitrary. 
+
+Of particular interest in the CSCPs presented below are general or localised examples of the contour lines appearing to be 'drawn towards' or 'repelled away' from high PPR values. In particular, our motivating concern, that reductions in age-specific mortality could in part be an aftefact of over-counting, which would lead to high positive PPR values, would therefore be signalled by contour lines which appear to be 'repelled by,, i.e. to bend sharply away from, red cells, with the degree of apparent 'repulsion' of the contour lines appearing to be positively related to the darkness of these cells. Conversely, this hypothesis would suggest that the contour lines would appear to be 'attracted to' blue cells. 
+
