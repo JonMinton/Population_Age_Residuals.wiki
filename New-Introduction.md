@@ -131,3 +131,39 @@ The second pattern we can clearly see in this image, which seems strong indicati
 
 ![short term composite](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_short_overall_composite.png)
 
+Figure XXX shows a 'localised' CSCP, focusing on the age region 20 to 50, and the years from 1970 to 2011. As with figure XX, the shading and colour indicates PPR, and the contour lines indicate specific log mortality rates. 
+
+Looking at this figure, we can see again that the PPR peaks in the 2000s appear to be associated with reductions in age specific mortality rates for younger adults. In particular, if we look at the contour in the bottom right quadrant of the male subplot labelled -3.0 , and the contour line labelled -3.5 in the bottom right quadrant of the female subplot, we see that in both subplots these particular contours rise sharply, almost vertically, in the early 2000s, indicating rapid reductions in ASMRs for young adults after this period. Visually, this gives the appearance of the contour lines 'avoiding' the positive PPR peaks.
+
+We can also see evidence that the positive PPR peak for young adults in the 2000s was not the first, and that something similar may have occurred in the years following 1989. In these years there are also vertical bands of positive PPR, though these are smaller in magnitude and less localised than the PPR change which occurred in the 2000s. For males, especially, there is also an indication that these were associated with reductions in ASMRs at younger ages. In particular, we see the contour line labelled -2.9 moving up almost vertically in the male sub-plot. The contour in the equivalent region within the Lexis surface for females, -3.4, shows a similar pattern but the effect is not as strong.
+
+There is also an indication that the positive association is not consistent over time and age. In particular, the positive PPRs for males aged between 30 and 40 was associated with a dip in ASMRs in the early 1990s. The reasons for this will become more apparent when we look at PPRs and ASMRs by regions within Europe. This suggests that if there is an inverse association between PPR and ASMR then it is likely to be a relatively recent phenomena. 
+
+### 6.3.1. Windowed correlation plot
+
+![Overall Corrs](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_long_overall_corrs.png)
+
+
+Figure XXX quantifies some of the associations identified in the previous few figures. What is shows is a series of 'windowed correlations', for each 'cell', the Spearman correlation between log ASMRs and PPRs for that cell, and all 'cells' up to six years before and after that cell, and all ages between six years younger and older. In total this means that each cell represents the correlations between 169 pairs of values. This window size of six cells was chosen in order to provide a reasonable compromise between the cell sample size, i.e. the total number of observations used to produce the correlations, and producing correlations that are focused enough to be able to pick up fairly localised effects. The code use to produce these analyses are available with this manuscript, and the effect of different window sizes on the results can be explored.
+
+Figure XXX confirms, but also quantifies, the main apparent association that the previous figures suggested: that a strong negative correlation has existed between PPRs and ASMRs for young adults since the early 2000s. We see this most clearly with the very dark blue patches of cells associated with females in their mid twenties after 2000, and males slightly older. In both cases, these patches peak at above -0.8. We also see that fairly strong negative correlations are also apparent for adults at almost all ages over twenty, after 2000, suggesting that the risk of denominator inflation biasing ASMRs may be a problem at older ages as well. 
+
+We also see some some other important patterns in the data. For example, positive rather than negative associations between PPR and ASMR for female children in the mid 1990s and early 1980s, and age effects, associated with the early to mid twenties, which have been present from before the 1960s, but which are negative for females and positive for males. We point out these patterns not in order to suggest explanations for them, but simply to note that they may warrant further explanation. The figures presented in the next section of this manuscript, presented for each of the regions within Europe, can offer clues about the most likely causes of these and other patterns. 
+
+
+## 6.4. Discussion of aggregated results
+
+...
+
+# 7. Results within regions
+
+## 7.1 Introduction
+
+In this section we disaggregate the results presented above further, subdividing Europe into four regions - Southern Europe, Northern Europe, Western Europe, and Eastern Europe. Different processes and trends have occurred in each of these regions, and the disaggregation makes it easier to see these differences. Whereas PPRs within Europe as a whole, comprising many countries with migration flows between countries, are indicative of miscounting due to the velocity of migration flows and less than full integration of record keeping systems, PPRs within smaller regions comprising a number of countries, or for a single country or regions within that country, are more likely to be the result of inwards and outwards patterns of migration. By looking at how patterns of positive PPR within one European region coincide with negative PPR within another European region, we can therefore get a clearer sense of the direction and extent of migration flows between these regions, even in the absence of the migration records themselves. 
+
+Lattice plots of CMRs can also tell use about differences in health trajectories between European regions.
+
+
+## 7.2 SCP lattice, overall
+
+![CMR Lattice ](https://raw.githubusercontent.com/JonMinton/Population_Age_Residuals/master/Figures/2011_long_lattice_cmr.png)
